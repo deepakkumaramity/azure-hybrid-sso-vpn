@@ -1,0 +1,13 @@
+# © Deepak Kumar
+# Dependencies
+node_modules/
+# Terraform local state
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+# Env
+.env
+# OS files
+.DS_Store
+Thumbs.db
